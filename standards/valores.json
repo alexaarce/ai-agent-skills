@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "descripcion": "Valores cerrados comunes a todas las apps. Ver data-model.md.",
+  "estado": ["borrador", "pendiente", "en_curso", "aprobado", "hecho", "error", "cancelado"],
+  "lado": ["personal", "trabajo"],
+  "motor_modo": ["automatico", "claude", "local"],
+  "motor": ["claude-agent-sdk", "ollama", "simulado"],
+  "origen_ia": ["chat", "ritual"],
+  "aparato": ["ordenador", "movil"]
+}
