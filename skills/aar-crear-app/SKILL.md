@@ -101,7 +101,7 @@ Lo que tiene que cumplir cualquier app que construye la persona, sea para ella o
 - Todo se usa con el teclado y se ve dónde está el foco.
 - Cada campo tiene su etiqueta y cada imagen su texto alternativo.
 - El color nunca es la única señal: un error lleva color, icono y texto.
-- Tamaño de letra, como guía: 16 px el cuerpo, 14 px en una app densa (mucha información en pantalla) y 12 px de mínimo. No es un límite fijo: una app puede salirse si lo necesita, con el motivo escrito en su estrategia (ejemplo: una app densa de edición, cuerpo a 13 px y etiquetas a 11 px, con el motivo escrito en su estrategia). Siempre se tiene que poder ampliar al 200 % sin que se rompa.
+- Tamaño de letra, como guía: 16 px el cuerpo, 14 px en una app densa (mucha información en pantalla) y 12 px de mínimo. No es un límite fijo: una app puede salirse si lo necesita, con el motivo escrito en su estrategia (ejemplo: una app densa de edición, cuerpo a 13 px y etiquetas a 11 px). Siempre se tiene que poder ampliar al 200 % sin que se rompa.
 - Funciona en el móvil.
 - Respeta el ajuste de "reducir movimiento" del sistema.
 - La página declara su idioma.

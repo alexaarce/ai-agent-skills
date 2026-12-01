@@ -119,7 +119,7 @@ description: "<Úsala cuando... Cubre...>"
 
 ## 7. Versiones y copia de seguridad
 
-- Carpeta: este repositorio. Es un repositorio de git privado: cada cambio queda como una versión con fecha y con los nombres de las skills que cambiaron.
+- Carpeta: este repositorio. Este repositorio es la copia oficial: cada cambio queda como una versión con fecha y con los nombres de las skills que cambiaron.
 - `skills/<nombre>/SKILL.md`: la copia oficial de cada skill. Lo que está en el repositorio remoto es la verdad; desde ahí se copia a donde se usa (sección Herramientas).
 - `inventario.md` en la raíz: qué skills hay, de qué es dueña cada una y qué tiene pendiente.
 - Una skill está guardada solo cuando su texto nuevo está en la copia instalada y se ha comprobado que es igual. Hasta entonces el archivo queda modificado sin commit: señal de que hay algo a medias.

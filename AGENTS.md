@@ -23,7 +23,7 @@ This repository holds portable skills in `skills/<name>/SKILL.md`, plus short sh
 - Do not add absolute or user paths, email addresses or real names other than the author credit in `README.md`, `README.es.md` and `LICENSE`.
 - Never write keys, tokens, passwords or other secrets in any file, including examples and CI.
 - Do not add a gitleaks configuration that weakens its default rules.
-- Do not make this repository public, change its visibility or add collaborators.
+- Do not change this repository's visibility or add collaborators unless the owner has given explicit written approval.
 - Each skill follows the structure in `skills/aar-crear-skill/SKILL.md`. One rule lives in one place; other skills point to it.
 - When a skill is added, removed or renamed, update `inventario.md` and both READMEs.
 - Skill bodies stay in Spanish. `README.md` and this file stay in English.
